@@ -1,0 +1,20 @@
+{"version": "v1", "registrationNumber": "SYN-000545", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-001212", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000302", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000333", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-001203", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-001389", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000286", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000029", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000067", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v1", "registrationNumber": "SYN-000148", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000545", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-001212", "groundedness": 3, "correctness": 3, "relevance": 4, "errors": ["Total equity actually increased from 7,772,879 in 2022 to 7,906,892 in 2024, contradicting the claim that total equity decreased.", "Pending claims amount calculation: CASE-2025-3192 (404,400) + CASE-2021-8029 (74,900) equals RM479,300, which is correct, but mentioning pending claims specifically requires precise summation of pending roles/status. Two cases are pending: Employment claim (404,400) and another Employment claim (74,900), total 479,300. This is actually correct based on the record."]}
+{"version": "v2", "registrationNumber": "SYN-000302", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000333", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-001203", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-001389", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000286", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000029", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000067", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
+{"version": "v2", "registrationNumber": "SYN-000148", "groundedness": 5, "correctness": 5, "relevance": 5, "errors": []}
